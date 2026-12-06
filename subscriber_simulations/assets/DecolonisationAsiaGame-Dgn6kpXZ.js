@@ -1,0 +1,32 @@
+import{n as e}from"./rolldown-runtime-Bh1tDfsg.js";import{i as t,r as n}from"./index-stB6R4tz.js";var r=e(t(),1),i=n(),a=[{id:`taxation`,name:`Heavy Taxation`,impact:10},{id:`labour`,name:`Forced Labour`,impact:15},{id:`nationalism`,name:`Nationalism`,impact:15},{id:`education`,name:`Western Education`,impact:15},{id:`revolution`,name:`Intl. Revolutionary Ideas`,impact:20},{id:`soldiers`,name:`Returning WW1 Soldiers`,impact:25}],o=[{id:`french_rule`,year:`1887`,title:`French Rule`,description:`Indo-China (Cambodia, Laos, Vietnam) under French occupation. Discontent brews right from the beginning.`,threshold:0},{id:`resistance`,year:`1910s-1920s`,title:`Growing Resistance`,description:`National consciousness grows due to exploitation and exposure to modern political ideas.`,threshold:30},{id:`mutiny`,year:`1929`,title:`Yen Bai Mutiny`,description:`Vietnamese soldiers mutiny. Failed attempt to assassinate the French Governor-General.`,threshold:60},{id:`ho_chi_minh`,year:`1930`,title:`Communist Party`,description:`Ho Chi Minh unites various communist groups to form the Indochinese Communist Party.`,threshold:80},{id:`viet_minh`,year:`1941`,title:`Viet Minh Formed`,description:`League for the Independence of Vietnam is formed to fight both French colonialists and Japanese occupiers.`,threshold:100}],s=()=>{let[e,t]=(0,r.useState)([]),[n,s]=(0,r.useState)(!1),c=e.reduce((e,t)=>e+(a.find(e=>e.id===t)?.impact||0),0);(0,r.useEffect)(()=>{c>=100&&!n&&setTimeout(()=>s(!0),1e3)},[c,n]);let l=e=>{t(t=>t.includes(e)?t.filter(t=>t!==e):[...t,e])};return(0,i.jsxs)(`div`,{style:{display:`flex`,flexDirection:`column`,gap:20,maxWidth:900,margin:`0 auto`,paddingTop:20},children:[(0,i.jsx)(`style`,{children:`
+        .responsive-grid {
+          display: grid;
+          grid-template-columns: 1fr 300px;
+          gap: 20px;
+        }
+        .responsive-header {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          border-bottom: 1px solid rgba(255,255,255,0.08);
+          padding-bottom: 16px;
+          margin-bottom: 20px;
+        }
+        .responsive-tabs {
+          display: flex;
+          gap: 8px;
+          margin-bottom: 20px;
+          overflow-x: auto;
+          padding-bottom: 4px;
+        }
+        @media (max-width: 768px) {
+          .responsive-grid {
+            grid-template-columns: 1fr;
+          }
+          .responsive-header {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 12px;
+          }
+        }
+  `}),(0,i.jsxs)(`div`,{className:`glass-card`,style:{padding:20},children:[(0,i.jsx)(`h3`,{style:{fontSize:18,marginBottom:8},children:`🌏 Roots of Resistance: Indo-China`}),(0,i.jsx)(`p`,{style:{color:`var(--text-secondary)`,fontSize:14},children:`Anti-colonial movements had multiple ideological and social roots. Select the historical catalysts below to see how they increased National Consciousness and drove the timeline toward independence.`})]}),(0,i.jsxs)(`div`,{style:{display:`flex`,gap:20,flexWrap:`wrap`},children:[(0,i.jsxs)(`div`,{style:{flex:`1 1 300px`,display:`flex`,flexDirection:`column`,gap:10},children:[(0,i.jsxs)(`div`,{className:`glass-card`,style:{padding:20,background:`#0f172a`,marginBottom:10},children:[(0,i.jsxs)(`div`,{style:{display:`flex`,justifyContent:`space-between`,marginBottom:5},children:[(0,i.jsx)(`span`,{style:{color:`#3498db`,fontWeight:`bold`},children:`National Consciousness`}),(0,i.jsxs)(`span`,{style:{color:`#3498db`},children:[c,`%`]})]}),(0,i.jsx)(`div`,{style:{width:`100%`,height:12,background:`rgba(255,255,255,0.1)`,borderRadius:6,overflow:`hidden`},children:(0,i.jsx)(`div`,{style:{width:`${c}%`,height:`100%`,background:`#3498db`,transition:`width 0.5s ease`}})})]}),(0,i.jsx)(`h4`,{style:{margin:`0 0 10px 0`},children:`Historical Catalysts`}),(0,i.jsx)(`div`,{style:{display:`grid`,gridTemplateColumns:`1fr 1fr`,gap:10},children:a.map(t=>{let n=e.includes(t.id);return(0,i.jsx)(`button`,{onClick:()=>l(t.id),style:{padding:`12px 10px`,borderRadius:8,border:`2px solid ${n?`#3498db`:`rgba(255,255,255,0.1)`}`,background:n?`rgba(52, 152, 219, 0.2)`:`var(--bg-panel)`,color:n?`#3498db`:`#fff`,cursor:`pointer`,fontWeight:`bold`,fontSize:13,transition:`all 0.2s ease`},children:t.name},t.id)})})]}),(0,i.jsxs)(`div`,{className:`glass-card`,style:{flex:`2 1 400px`,padding:20},children:[(0,i.jsx)(`h4`,{style:{margin:`0 0 20px 0`},children:`Historical Timeline`}),(0,i.jsxs)(`div`,{style:{position:`relative`,paddingLeft:30},children:[(0,i.jsx)(`div`,{style:{position:`absolute`,left:8,top:0,bottom:0,width:4,background:`rgba(255,255,255,0.1)`,borderRadius:2}}),o.map((e,t)=>{let n=c>=e.threshold;return(0,i.jsxs)(`div`,{style:{position:`relative`,marginBottom:t===o.length-1?0:25,opacity:n?1:.3,transition:`opacity 0.5s ease`,transform:n?`translateX(0)`:`translateX(-10px)`},children:[(0,i.jsx)(`div`,{style:{position:`absolute`,left:-28,top:4,width:16,height:16,borderRadius:`50%`,background:n?`#3498db`:`#333`,border:`3px solid ${n?`#fff`:`#555`}`,transition:`all 0.5s ease`,boxShadow:n?`0 0 10px #3498db`:`none`}}),(0,i.jsx)(`div`,{style:{color:`#3498db`,fontWeight:`bold`,fontSize:14},children:e.year}),(0,i.jsx)(`div`,{style:{color:`#fff`,fontWeight:`bold`,fontSize:16,marginBottom:5},children:e.title}),(0,i.jsx)(`div`,{style:{color:`var(--text-secondary)`,fontSize:13,lineHeight:1.5},children:e.description})]},e.id)})]})]})]}),n&&(0,i.jsx)(`div`,{className:`glass-card`,style:{padding:25,border:`2px solid #2ecc71`,background:`rgba(46, 204, 113, 0.1)`,animation:`fadeIn 1s ease`},children:(0,i.jsxs)(`div`,{style:{padding:15,background:`rgba(0,0,0,0.3)`,borderRadius:8},children:[(0,i.jsx)(`h4`,{style:{color:`#2ecc71`,margin:`0 0 5px 0`},children:`Historical Note`}),(0,i.jsx)(`p`,{style:{color:`#e2e8f0`,fontSize:14,margin:0},children:`The emergence of the Viet Minh in 1941 was the culmination of decades of growing national consciousness. Fueled by economic exploitation, international exposure (WWI), and revolutionary ideologies, the Vietnamese resistance movement eventually led to the First Indochina War and the end of French colonial rule in 1954.`})]})})]})};export{s as DecolonisationAsiaGame};

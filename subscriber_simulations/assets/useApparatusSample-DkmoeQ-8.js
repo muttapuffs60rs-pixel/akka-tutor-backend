@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Bh1tDfsg.js";import{i as t}from"./index-stB6R4tz.js";var n=e(t(),1);function r(e,t){let r=(0,n.useRef)(t);r.current=t;let[i,a]=(0,n.useState)(0);return(0,n.useEffect)(()=>{if(!e){a(0);return}let t=window.setInterval(()=>a(r.current()),33);return()=>window.clearInterval(t)},[e]),e?i:0}export{r as t};

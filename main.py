@@ -1,3 +1,4 @@
+from simulations_access import create_simulations_router
 from visitor_analytics import create_visitor_router
 from signup_help import create_signup_help_router
 from simple_arithmetic import simple_product
@@ -156,6 +157,7 @@ app.include_router(create_profile_activity_router(supabase, get_current_user))
 app.include_router(create_referral_router(supabase, get_current_user))
 app.include_router(create_visitor_router(supabase))
 app.include_router(create_signup_help_router(supabase))
+app.include_router(create_simulations_router(supabase, get_current_user))
 
 TOPUP_PACKS = {"topup_49": {"amount": 49, "credits": 300_000}}
 

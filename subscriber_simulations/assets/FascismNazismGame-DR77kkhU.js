@@ -1,0 +1,32 @@
+import{n as e}from"./rolldown-runtime-Bh1tDfsg.js";import{i as t,r as n}from"./index-stB6R4tz.js";var r=e(t(),1),i=n(),a=[{id:`mutilated_victory`,name:`Mutilated Victory`,description:`Nationalists were unhappy with marginal territorial gains from the Treaty of Versailles.`,impact:15},{id:`inflation`,name:`Inflation & Economic Crisis`,description:`The financial cost of WWI was huge, leading to severe inflation and loss of purchasing power.`,impact:20},{id:`strikes`,name:`Protests and Strikes`,description:`Frequent strikes by workers caused widespread disruption and fear among the middle class.`,impact:15},{id:`socialism_fear`,name:`Fear of Socialism`,description:`Socialists gained seats, proclaiming Bolshevism. Property owners feared a communist revolution.`,impact:20},{id:`weak_gov`,name:`Weak Coalition Governments`,description:`Successive democratic governments failed to maintain order or solve economic issues.`,impact:15},{id:`political_violence`,name:`Political Violence`,description:`Armed squads (like the Blackshirts) roamed the streets, using violence against opponents.`,impact:15}],o=()=>{let[e,t]=(0,r.useState)([]),[n,o]=(0,r.useState)(!1),s=Math.max(0,100-e.reduce((e,t)=>e+(a.find(e=>e.id===t)?.impact||0),0)),c=100-s,l=e=>{n||t(t=>{let n=t.includes(e)?t.filter(t=>t!==e):[...t,e];return Math.max(0,100-n.reduce((e,t)=>e+(a.find(e=>e.id===t)?.impact||0),0))<=0&&setTimeout(()=>o(!0),500),n})};return(0,i.jsxs)(`div`,{style:{display:`flex`,flexDirection:`column`,gap:20,maxWidth:800,margin:`0 auto`,paddingTop:20},children:[(0,i.jsx)(`style`,{children:`
+        .responsive-grid {
+          display: grid;
+          grid-template-columns: 1fr 300px;
+          gap: 20px;
+        }
+        .responsive-header {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          border-bottom: 1px solid rgba(255,255,255,0.08);
+          padding-bottom: 16px;
+          margin-bottom: 20px;
+        }
+        .responsive-tabs {
+          display: flex;
+          gap: 8px;
+          margin-bottom: 20px;
+          overflow-x: auto;
+          padding-bottom: 4px;
+        }
+        @media (max-width: 768px) {
+          .responsive-grid {
+            grid-template-columns: 1fr;
+          }
+          .responsive-header {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 12px;
+          }
+        }
+  `}),(0,i.jsxs)(`div`,{className:`glass-card`,style:{padding:20},children:[(0,i.jsx)(`h3`,{style:{fontSize:18,marginBottom:8},children:`⚖️ Democratic Instability Simulator (Italy, Post-WWI)`}),(0,i.jsx)(`p`,{style:{color:`var(--text-secondary)`,fontSize:14},children:`Observe how multiple post-war crises weakened democratic institutions in Italy. Select the pressures to see their impact on national stability.`})]}),(0,i.jsxs)(`div`,{style:{display:`flex`,gap:20,flexWrap:`wrap`},children:[(0,i.jsxs)(`div`,{className:`glass-card`,style:{flex:`1 1 300px`,padding:20,background:`#0f172a`},children:[(0,i.jsx)(`h4`,{style:{margin:`0 0 20px 0`,color:`#fff`},children:`National Status`}),(0,i.jsxs)(`div`,{style:{marginBottom:20},children:[(0,i.jsxs)(`div`,{style:{display:`flex`,justifyContent:`space-between`,marginBottom:5},children:[(0,i.jsx)(`span`,{style:{color:`#2ecc71`,fontWeight:`bold`},children:`Democratic Stability`}),(0,i.jsxs)(`span`,{style:{color:`#2ecc71`},children:[s,`%`]})]}),(0,i.jsx)(`div`,{style:{width:`100%`,height:20,background:`rgba(255,255,255,0.1)`,borderRadius:10,overflow:`hidden`},children:(0,i.jsx)(`div`,{style:{width:`${s}%`,height:`100%`,background:`#2ecc71`,transition:`width 0.5s ease`}})})]}),(0,i.jsxs)(`div`,{children:[(0,i.jsxs)(`div`,{style:{display:`flex`,justifyContent:`space-between`,marginBottom:5},children:[(0,i.jsx)(`span`,{style:{color:`#e74c3c`,fontWeight:`bold`},children:`Extremist Support`}),(0,i.jsxs)(`span`,{style:{color:`#e74c3c`},children:[c,`%`]})]}),(0,i.jsx)(`div`,{style:{width:`100%`,height:20,background:`rgba(255,255,255,0.1)`,borderRadius:10,overflow:`hidden`},children:(0,i.jsx)(`div`,{style:{width:`${c}%`,height:`100%`,background:`#e74c3c`,transition:`width 0.5s ease`}})})]}),s<=0&&(0,i.jsx)(`div`,{style:{marginTop:20,padding:15,background:`rgba(231, 76, 60, 0.2)`,borderRadius:8,border:`1px solid #e74c3c`,textAlign:`center`,color:`#e74c3c`,fontWeight:`bold`},children:`CRITICAL INSTABILITY REACHED`})]}),(0,i.jsx)(`div`,{style:{flex:`2 1 400px`,display:`grid`,gridTemplateColumns:`repeat(auto-fit, minmax(180px, 1fr))`,gap:10},children:a.map(t=>{let r=e.includes(t.id);return(0,i.jsxs)(`button`,{onClick:()=>l(t.id),disabled:n,style:{padding:15,borderRadius:12,border:`2px solid ${r?`#e74c3c`:`rgba(255,255,255,0.1)`}`,background:r?`rgba(231, 76, 60, 0.1)`:`var(--bg-panel)`,color:`#fff`,cursor:n?`not-allowed`:`pointer`,textAlign:`left`,transition:`all 0.2s ease`,opacity:n&&!r?.5:1},children:[(0,i.jsx)(`div`,{style:{fontWeight:`bold`,marginBottom:5,color:r?`#e74c3c`:`#fff`},children:t.name}),(0,i.jsx)(`div`,{style:{fontSize:12,color:`var(--text-muted)`},children:t.description})]},t.id)})})]}),n&&(0,i.jsxs)(`div`,{className:`glass-card`,style:{padding:25,border:`2px solid #f39c12`,background:`rgba(243, 156, 18, 0.1)`,animation:`fadeIn 1s ease`},children:[(0,i.jsxs)(`h3`,{style:{color:`#f39c12`,margin:`0 0 10px 0`,display:`flex`,alignItems:`center`,gap:10},children:[(0,i.jsx)(`span`,{style:{fontSize:24},children:`🏛️`}),` 1922: March on Rome`]}),(0,i.jsx)(`p`,{style:{color:`#fff`,fontSize:15,lineHeight:1.6,margin:`0 0 15px 0`},children:`As democratic stability collapsed under the weight of economic ruin, political violence, and public discontent, extremist movements promised order.`}),(0,i.jsxs)(`div`,{style:{padding:15,background:`rgba(0,0,0,0.3)`,borderRadius:8},children:[(0,i.jsx)(`h4`,{style:{color:`#f1c40f`,margin:`0 0 5px 0`},children:`Historical Note`}),(0,i.jsx)(`p`,{style:{color:`#e2e8f0`,fontSize:14,margin:0},children:`In October 1922, Benito Mussolini and his Fascist Blackshirts marched on Rome. Fearing a civil war, the King invited Mussolini to become Prime Minister. Italy gradually transformed into a Fascist dictatorship as democratic institutions were dismantled, illustrating how democracies can fail when faced with overwhelming systemic crises.`})]}),(0,i.jsx)(`button`,{onClick:()=>{t([]),o(!1)},style:{marginTop:20,padding:`10px 20px`,background:`transparent`,border:`1px solid #f39c12`,color:`#f39c12`,borderRadius:6,cursor:`pointer`,fontWeight:`bold`},children:`Reset Simulator`})]})]})};export{o as FascismNazismGame};
