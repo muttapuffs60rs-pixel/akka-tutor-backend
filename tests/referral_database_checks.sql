@@ -15,7 +15,7 @@ BEGIN
   PERFORM public.apply_verified_subscription(friend,'test-'||friend,'test-order-'||friend,tier,'test',now(),now()+interval '30 days');
   IF coalesce((public.referral_summary(inviter)->>'remaining')::bigint,0)<>total THEN RAISE EXCEPTION 'Test reward became spendable'; END IF;
   PERFORM public.apply_verified_subscription(friend,'live-'||friend,'live-order-'||friend,tier,'live',now(),now()+interval '30 days');
-  reward:=CASE tier WHEN 'tier_49_daily' THEN 10000 WHEN 'tier_199' THEN 20000 WHEN 'tier_499' THEN 30000 ELSE 50000 END;
+  reward:=CASE tier WHEN 'tier_49_daily' THEN 10000 WHEN 'tier_199' THEN 200000 WHEN 'tier_499' THEN 300000 ELSE 500000 END;
   total:=total+reward;
   PERFORM public.apply_verified_subscription(friend,'live-'||friend,'live-order-'||friend,tier,'live',now(),now()+interval '30 days');
   PERFORM public.apply_verified_subscription(friend,'renew-'||friend,'renew-order-'||friend,tier,'live',now(),now()+interval '30 days');

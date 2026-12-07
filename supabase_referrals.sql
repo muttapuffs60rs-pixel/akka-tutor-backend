@@ -46,7 +46,7 @@ DECLARE inviter uuid; reward bigint; old public.profiles%ROWTYPE; existing publi
   IF existing.user_id<>uid OR existing.payment_id<>payment_value OR existing.order_id<>order_value OR existing.tier_id<>tier_value OR existing.mode<>mode_value THEN RAISE EXCEPTION 'Payment identity conflict'; END IF;
   RETURN jsonb_build_object('success',true,'replayed',true);
  END IF;
- reward:=CASE tier_value WHEN 'tier_49_daily' THEN 10000 WHEN 'tier_199' THEN 20000 WHEN 'tier_499' THEN 30000 WHEN 'tier_999' THEN 50000 ELSE NULL END;
+ reward:=CASE tier_value WHEN 'tier_49_daily' THEN 10000 WHEN 'tier_199' THEN 200000 WHEN 'tier_499' THEN 300000 WHEN 'tier_999' THEN 500000 ELSE NULL END;
  IF reward IS NULL OR mode_value NOT IN ('test','live') THEN RAISE EXCEPTION 'Invalid verified plan'; END IF;
  first_payment:=NOT EXISTS(SELECT 1 FROM public.verified_subscription_payments WHERE user_id=uid AND mode=mode_value);
  INSERT INTO public.verified_subscription_payments VALUES(payment_value,order_value,uid,tier_value,mode_value,now());
